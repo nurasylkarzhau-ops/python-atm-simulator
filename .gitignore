@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+clients.json
+clients.tmp
+.DS_Store
